@@ -1,0 +1,1 @@
+[Manual de usuario](https://github.com/frosal/Callejero3x4Doc/blob/master/ManualDeUso.pdf)
